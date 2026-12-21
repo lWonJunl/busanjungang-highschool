@@ -1,0 +1,49 @@
+All Rights Reserved
+SPDX-License-Identifier: LicenseRef-All-Rights-Reserved
+
+Copyright (c) 2023-2026 lWonJunl. All rights reserved.
+
+The original source code, documents, notes, data, and configuration authored
+by the copyright holder in this repository (the "Work") may not be copied,
+modified, distributed, published, or used commercially without the prior
+written permission of the copyright holder. The Work may not be used to train,
+fine-tune, or evaluate machine-learning models, to build datasets, or for
+text and data mining.
+
+1. THIRD-PARTY MATERIALS.
+   Course materials, textbooks, problem sets, institutional materials, and
+   third-party libraries, fonts, and assets are not covered by this notice and
+   remain subject to their owners' terms. Their presence in this repository
+   does not grant any right to use them.
+
+2. NO IMPLIED LICENSE.
+   If this repository is accidentally made public or otherwise exposed, that
+   exposure grants no license of any kind. Except for viewing and forking as
+   permitted by the hosting platform's terms of service, no rights are granted.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+   DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE WORK.
+
+4. PROJECT-SPECIFIC TERMS.
+   (a) School materials. Textbooks, worksheets, and teaching materials
+       supplied by the school, its teachers, or the project club belong
+       to their owners and are not part of the Work. The Work covers only
+       the author's own code, notebooks, and analysis write-ups.
+   (b) Public data. Public datasets used in the analyses remain subject
+       to their publishers' terms, including any attribution or usage
+       conditions (such as KOGL). These include data from the Korea
+       Meteorological Administration, KOSIS, the Ministry of the
+       Interior and Safety, the Seoul Open Data Plaza, and the Minimum
+       Wage Commission. Data collected from websites is not part of the
+       Work. Tables and charts in notebook outputs that show such data
+       remain subject to the same terms. The Work covers only the
+       author's processing and analysis, not the underlying data.
+   (c) Third-party notebook content. Boilerplate or output in notebooks
+       that originates from third-party tools (for example, Google Colab
+       templates under the Apache License 2.0) remains under its
+       original terms.
+   (d) No misrepresentation. The Work may not be submitted or presented
+       as the work of anyone other than its author, including for
+       coursework or assessments.

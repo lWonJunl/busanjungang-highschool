@@ -138,3 +138,7 @@ busanjungang-highschool/
 * 노트북을 처음부터 다시 실행하려면 각 프로젝트 README에 적힌 파일명의 데이터를 Google Colab에 별도로 업로드해야 합니다.
 * 일부 노트북은 Google Colab의 파일 업로드와 한글 폰트 설치 과정이 필요합니다.
 * Turtle 프로그램은 그래픽 창을 사용할 수 있는 데스크톱 환경에서 실행해야 합니다.
+
+## 라이선스
+
+직접 작성한 부분은 [All Rights Reserved](LICENSE)입니다. 강의 자료와 외부 자료는 각 권리자의 조건을 따릅니다.
